@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed, #2563eb);
+    min-height: 100vh;
+}
+
+.hero {
+    min-height: 100vh;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.logo-circle {
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border-radius: 50%;
+    background: white;
+    color: #4f46e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+
+h1 {
+    color: white;
+}
+
+.lead {
+    color: rgba(255,255,255,.9);
+}
+
+.card {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-header {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 17px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(79,70,229,.4);
+}
+
+.btn-primary {
+    background: #4f46e5;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #3730a3;
+}
+
+pre {
+    background: #1e293b;
+    color: #22c55e;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 15px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+}
+
+table th {
+    background: #4f46e5 !important;
+    color: white;
+}
+
+table td,
+table th {
+    padding: 12px !important;
+}
+
+footer {
+    margin-top: 50px;
+    color: white;
+}

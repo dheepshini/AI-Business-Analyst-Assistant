@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Business Analyst Assistant</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <div class="logo-circle">
+
+            <i class="fa-solid fa-robot"></i>
+
+        </div>
+
+        <h1 class="display-5 fw-bold mt-3">
+
+            AI Business Analyst Assistant
+
+        </h1>
+
+        <p class="lead">
+
+            Ask business questions in plain English and let AI generate SQL,
+            execute queries, and provide business insights.
+
+        </p>
+
+    </div>
+
+    <div class="card shadow-lg border-0">
+
+        <div class="card-body p-4">
+
+            <form method="POST">
+
+                <label class="form-label">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Ask Your Business Question
+
+                </label>
+
+                <input
+                    type="text"
+                    name="question"
+                    class="form-control form-control-lg"
+                    placeholder="Example: Which region has the highest total sales?"
+                    value="{{ question }}"
+                    required>
+
+                <button class="btn btn-primary btn-lg mt-4 w-100">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    Generate Analysis
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="row mt-5">
+        {% if sql %}
+<div class="col-12 mt-4">
+
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-primary text-white">
+
+            <h4 class="mb-0">
+                <i class="fa-solid fa-code"></i>
+                Generated SQL
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+<pre>{{ sql }}</pre>
+
+        </div>
+
+    </div>
+
+</div>
+{% endif %}
+
+
+{% if table %}
+<div class="col-12 mt-4">
+
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-success text-white">
+
+            <h4 class="mb-0">
+                <i class="fa-solid fa-table"></i>
+                Query Result
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+{{ table|safe }}
+
+        </div>
+
+    </div>
+
+</div>
+{% endif %}
+
+
+{% if insight %}
+<div class="col-12 mt-4">
+
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-warning">
+
+            <h4 class="mb-0">
+                <i class="fa-solid fa-lightbulb"></i>
+                Business Insight
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="fs-5">
+
+                {{ insight }}
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+{% endif %}
+    </div>
+
+    <footer class="text-center mt-5 pb-4">
+
+        <hr>
+
+        <p class="text-muted">
+
+            🤖 AI Business Analyst Assistant |
+            Powered by <strong>Groq + Llama 3.3 + SQLite + Flask</strong>
+
+        </p>
+
+    </footer>
+
+</div>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+    </div>
+
+</div>
+
+<footer class="text-center text-white py-4 mt-5">
+
+    <p class="mb-0">
+        © 2026 AI Business Analyst Assistant | Built with Flask, Groq & SQLite
+    </p>
+
+</footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
