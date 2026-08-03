@@ -3,6 +3,8 @@
 An AI-powered web application that enables non-technical users to analyze business databases using natural language. The system converts plain English questions into optimized SQL queries via the Groq LLM API, executes them on an SQLite database, and returns concise, AI-generated business insights.
 
 ---
+![App Demo 1](demp.png)
+![App Demo 2](demo-2.png)
 
 ## 🚀 Key Features
 * **Natural Language to SQL:** Translates plain English business queries into executable SQL commands using Groq LLM.
